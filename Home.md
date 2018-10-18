@@ -6,6 +6,13 @@ https://skillconnect.herokuapp.com
 admin@silverion.com
 pass: ライン等で共有
 
+## プロジェクト管理ツール
+
+zenhub
+
+chrome://extensions/?id=ogcgkffhplmphkaahpmffcafajaocjbd
+
+
 ## 動作環境
 
 * https://dashboard.heroku.com/apps/skillconnect/access
