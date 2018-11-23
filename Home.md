@@ -28,6 +28,10 @@ chrome://extensions/?id=ogcgkffhplmphkaahpmffcafajaocjbd
 7. `heroku apps:info` により skillconnectにデフォルトでつながることを確認する
 8. `heroku run bash`　でssh接続が確認出来る
 
+### databaseのリストア
+コマンド `rails db:reset` が使えないので
+
+`$ heroku pg:reset DATABASE' を使う
 
 # 開発環境
 
